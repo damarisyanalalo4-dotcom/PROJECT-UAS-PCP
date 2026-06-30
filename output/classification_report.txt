@@ -1,0 +1,11 @@
+                                precision    recall  f1-score   support
+
+    Cassava___bacterial_blight       0.00      0.00      0.00       217
+Cassava___brown_streak_disease       0.00      0.00      0.00       437
+        Cassava___green_mottle       0.11      1.00      0.20       477
+             Cassava___healthy       0.00      0.00      0.00       515
+      Cassava___mosaic_disease       0.00      0.00      0.00      2631
+
+                      accuracy                           0.11      4277
+                     macro avg       0.02      0.20      0.04      4277
+                  weighted avg       0.01      0.11      0.02      4277
